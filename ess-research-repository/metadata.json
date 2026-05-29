@@ -1,0 +1,6 @@
+{
+  "name": "ESS Research Repository",
+  "description": "An interactive digital research library with multi-faceted filtering, metadata auto-extraction, and an AI synthesis generator powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Roboto", "Inter", "Helvetica Neue", sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-serif: "Georgia", "Cambria", "Times New Roman", Times, serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  /* Scholastic Deep Green Theme Palette (#065d03) */
+  --color-brand-50: #f1fbf0;
+  --color-brand-100: #dff6dd;
+  --color-brand-200: #b8ecb4;
+  --color-brand-500: #065d03;
+  --color-brand-600: #065d03;
+  --color-brand-700: #054d02;
+  --color-brand-800: #033d01;
+  --color-brand-900: #022501;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc;
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+}
+
